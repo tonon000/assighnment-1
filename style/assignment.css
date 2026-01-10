@@ -278,3 +278,139 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+.solution-section {
+    padding: 100px 20px;
+    background-color: #ffffff;
+}
+
+.solution-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+/* LEFT IMAGE */
+.solution-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.solution-image img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+}
+
+/* RIGHT CONTENT */
+.solution-content {
+    flex: 1;
+}
+
+.label {
+    color: #3cb371;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    display: inline-block;
+}
+
+.solution-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0b1f33;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #6b7a90;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.features {
+    list-style: none;
+}
+
+.features li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 14px;
+    color: #0b1f33;
+    font-size: 15px;
+}
+
+.features li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .solution-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .features li {
+        text-align: left;
+    }
+}
+
+.cta {
+    max-width: 1100px;
+    margin: 100px auto;
+    background-color: #f9f7f2;
+    border-radius: 18px;
+    padding: 80px 20px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cta h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #0b1f33;
+    margin-bottom: 15px;
+}
+
+.cta-text {
+    font-size: 16px;
+    color: #6b7a90;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #4c8b5f;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 26px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.cta-note {
+    margin-top: 18px;
+    font-size: 13px;
+    color: #7a8a9a;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .cta h2 {
+        font-size: 28px;
+    }
+}
