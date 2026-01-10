@@ -1,23 +1,23 @@
-/* Reset */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Body */
+
 body {
     min-height: 100vh;
     font-family: Arial, sans-serif;
     background-color: #ffffff;
 }
 
-/* Header */
+
 .header {
     padding: 16px 0 px 0;
 }
 
-/* Navigation */
+
 nav {
     width: 70%;
     max-width: 1200px;
@@ -26,7 +26,7 @@ nav {
     align-items: center;
 }
 
-/* Logo */
+
 .logo {
     flex: 1;
 }
@@ -54,7 +54,7 @@ nav {
 
 
 
-/* Right Button */
+
 .right-btn {
     flex: 1;
     display: flex;
@@ -70,8 +70,7 @@ nav {
     font-weight: 600;
 }
 
-/* Banner */
-/* Banner */
+
 #banner {
     position: relative;
     background: url(../assets/hero-bg.png) center / cover no-repeat;
@@ -89,7 +88,7 @@ nav {
     border-radius: 8px;
 }
 
-/* Dark overlay */
+
 #banner::before {
     content: "";
     position: absolute;
@@ -98,7 +97,6 @@ nav {
     border-radius: 8px;
 }
 
-/* Early Access Badge */
 .early-access {
     position: relative;
     z-index: 2;
@@ -127,7 +125,7 @@ nav {
     height: 16px;
 }
 
-/* Banner Content */
+
 .banner-content {
     position: relative;
     z-index: 2;
@@ -203,3 +201,80 @@ nav {
     transform: translateY(-2px);
 }
 
+body {
+    background-color: #ffffff;
+}
+
+.notes-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.notes-section h1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #0b1f33;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #6b7a90;
+    font-size: 16px;
+    margin-bottom: 60px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.icon {
+    width: 55px;
+    height: 55px;
+    background-color: #ff5a5a;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 22px;
+}
+
+.card h3 {
+    font-size: 18px;
+    color: #0b1f33;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #6b7a90;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
